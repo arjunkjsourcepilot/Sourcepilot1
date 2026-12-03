@@ -131,3 +131,9 @@ create policy "Members can read their membership rows"
 -- Deliberately no client-side INSERT/DELETE/role-change policies for memberships.
 -- Workspace invitations and member administration will be implemented server-side
 -- in a later phase after authorization flows are designed.
+
+
+-- Explicit table privileges complement RLS policies.
+grant select, update on public.profiles to authenticated;
+grant select, update on public.organizations to authenticated;
+grant select on public.organization_members to authenticated;
