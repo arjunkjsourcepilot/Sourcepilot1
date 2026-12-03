@@ -30,7 +30,7 @@ export default function Auth({ onBack }) {
           password,
           options: {
             emailRedirectTo: window.location.origin,
-            data: { business_name: business.trim() || 'My business' }
+            data: { company_name: business.trim() || 'My business' }
           }
         })
         if (authError) throw authError
